@@ -1,0 +1,155 @@
+:root {
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+  color: #172033;
+  background: #f4f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f4f7fb;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 78% 0%, rgba(49, 128, 255, 0.12), transparent 30%),
+    linear-gradient(180deg, #f8fbff 0%, #eef3f9 100%);
+}
+
+.app-header {
+  height: auto;
+  padding: 28px clamp(18px, 4vw, 48px);
+  color: #172033;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-end;
+}
+
+.app-header h1.ant-typography {
+  margin: 4px 0 0;
+  color: #172033;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.eyebrow {
+  color: #2f6fef;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.header-stats {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.header-stats span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  color: #31506f;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid #dbe5f1;
+  border-radius: 8px;
+}
+
+.app-content {
+  padding: 0 clamp(18px, 4vw, 48px) 40px;
+}
+
+.panel {
+  border: 1px solid #dbe5f1;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(38, 65, 105, 0.08);
+}
+
+.result-panel {
+  min-height: 640px;
+}
+
+.result-panel .ant-card-body {
+  min-height: 570px;
+}
+
+.empty-state {
+  min-height: 520px;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  color: #6d7d91;
+}
+
+.empty-state h3.ant-typography {
+  color: #263b54;
+}
+
+.run-status {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) repeat(3, minmax(90px, 120px));
+  gap: 12px;
+  margin-bottom: 14px;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #e1e8f0;
+  border-radius: 8px;
+}
+
+.run-status .ant-statistic-title {
+  margin-bottom: 4px;
+  color: #6d7d91;
+  font-size: 12px;
+}
+
+.run-status .ant-statistic-content {
+  color: #263b54;
+  font-size: 15px;
+}
+
+.result-content {
+  min-height: 520px;
+  margin: 0;
+  padding: 18px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #152238;
+  background: #f8fafc;
+  border: 1px solid #e1e8f0;
+  border-radius: 8px;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .app-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .app-header h1.ant-typography {
+    font-size: 28px;
+  }
+
+  .header-stats {
+    justify-content: flex-start;
+  }
+
+  .result-panel,
+  .result-panel .ant-card-body,
+  .empty-state,
+  .result-content {
+    min-height: 360px;
+  }
+
+  .run-status {
+    grid-template-columns: 1fr 1fr;
+  }
+}

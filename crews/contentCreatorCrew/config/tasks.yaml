@@ -1,0 +1,32 @@
+project_understanding_task:
+  description: >
+    阅读项目输入和市场分析，提炼产品定位、关键卖点、目标受众、购买动机和主要阻碍。
+
+    客户网站：{customer_domain}
+    补充参考网站：
+    {supplemental_domains}
+    项目描述：{project_description}
+    市场分析：{market_analysis}
+  expected_output: >
+    一份项目理解摘要，包含产品定位、核心价值、目标受众、差异化机会和营销挑战。
+
+marketing_strategy_task:
+  description: >
+    基于项目理解和市场分析，制定营销战略。需要覆盖核心信息架构、渠道组合、
+    内容主题、转化路径和阶段性 KPI 建议。
+  expected_output: >
+    一份中文营销战略方案，包含目标、受众、主张、渠道、内容支柱、转化路径和执行优先级。
+
+campaign_idea_task:
+  description: >
+    基于营销战略，生成 3 个活动创意。每个创意需要包含活动名称、核心概念、目标人群、
+    传播渠道、关键资产和行动号召。
+  expected_output: >
+    3 个可执行活动创意，结构清晰，适合 B2B 技术产品获客。
+
+copy_creation_task:
+  description: >
+    基于前序任务结果，生成最终营销文案。请包含官网 Hero 文案、落地页章节文案、
+    3 条社媒短文、1 封销售线索培育邮件和 5 个广告标题。
+  expected_output: >
+    一份普通文本格式的中文营销内容包，包含营销策略摘要、活动创意和完整文案。

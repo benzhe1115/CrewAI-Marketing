@@ -1,0 +1,5 @@
+[project]
+name = "flowstest"
+version = "0.1.0"
+description = "Compatibility package for CrewAI marketing flow tests"
+requires-python = ">=3.10"
